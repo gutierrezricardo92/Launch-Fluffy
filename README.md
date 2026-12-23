@@ -1,6 +1,6 @@
 # Launch-Fluffy
 
-A lightweight launcher for [Fluffy Mod Manager](https://www.nexusmods.com/site/mods/818), designed to simplify its execution and integration with [Playnite](https://playnite.link/).
+A lightweight launcher for [Fluffy Mod Manager](https://www.fluffyquack.com/), designed to simplify its execution and integration with [Playnite](https://playnite.link/).
 
 ## Features
 
@@ -24,7 +24,7 @@ Fluffy-Launch/
 - Windows 10 / Windows 11.
 - Windows PowerShell 5.1 or PowerShell 7+.
 - [Playnite](https://playnite.link/) — Game library manager.
-- [Fluffy Mod Manager](https://www.nexusmods.com/site/mods/818) — Mod manager for supported games.
+- [Fluffy Mod Manager](https://www.fluffyquack.com/) — Mod manager for supported games.
 
 ## Installation
 
