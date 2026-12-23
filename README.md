@@ -22,7 +22,7 @@ Fluffy-Launch/
 ## Requirements
 
 - Windows 10 / Windows 11.
-- PowerShell 7 or later.
+- Windows PowerShell 5.1 or PowerShell 7+.
 - Fluffy Mod Manager.
 
 ## Installation
