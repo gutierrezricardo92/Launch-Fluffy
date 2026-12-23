@@ -1,0 +1,13 @@
+{
+    "es": {
+        "Title": "Fluffy Mod Manager",
+        "Errors": {
+            "InvalidGame": "Identificador de juego no válido: {0}",
+            "FluffyOpen": "Cierra Fluffy Mod Manager antes de continuar.",
+            "ConfigMissing": "No se encontró Data\\config.cfg.",
+            "ExecutableMissing": "No se encontró Modmanager.exe.",
+            "KeyNotFound": "No se encontró modman_default_game.",
+            "UnexpectedError": "Se produjo un error inesperado. Consulta la terminal para obtener más información."
+        }
+    }
+}
